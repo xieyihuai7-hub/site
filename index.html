@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>谁是高手 官方网站</title>
+<meta name="claude:search" content="安卓横屏双人搞笑街头格斗游戏《谁是高手》的官方介绍页。页面有游戏看点、五位角色介绍、操作说明、六个街头场景、实战截图和试玩版下载入口。风格是九十年代南方小镇街机厅,深蓝夜色配街机红黄。也可以叫街机格斗游戏官网、手机格斗游戏宣传页。">
+<meta name="description" content="谁是高手:90 年代南方小镇背景的安卓横屏双人搞笑街头格斗游戏,支持局域网联机,5 位角色、6 个街头场景。">
+<style>
+/* 方向:九十年代南方小镇夜晚的街机厅。深蓝夜色做底,街机红做主色,街机黄只用在按钮和数字上。
+   标题用毛笔字,正文用系统黑体,不加载外部字体,国内打开也快。 */
+@font-face { font-family: 'Brush'; src: url(fonts/brush.woff2) format('woff2'); font-display: swap; }
+:root {
+  --night: #120f26; --night2: #1b1638; --paper: #efe3c6; --red: #e2392d; --yellow: #ffd23f; --ink: #f4eee0; --mute: #a9a3c4;
+  --brush: 'Brush', 'STKaiti', 'KaiTi', serif; --sans: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--night); color: var(--ink); font: 16px/1.75 var(--sans); }
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+h1, h2, h3, p { margin: 0; }
+h2, h3 { text-wrap: balance; }
+:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+.wrap { width: min(1080px, 100% - 32px); margin: 0 auto; }
+.brush { font-family: var(--brush); font-weight: 400; letter-spacing: .04em; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+
+<style>
+nav { position: sticky; top: 0; z-index: 10; background: rgba(18,15,38,.92); border-bottom: 2px solid var(--red); }
+nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; flex-wrap: wrap; padding: 4px 0; }
+nav b { font-size: 22px; color: var(--yellow); }
+nav ul { display: flex; gap: 4px 18px; list-style: none; margin: 0; padding: 0; flex-wrap: wrap; font-size: 15px; }
+nav a { text-decoration: none; color: var(--mute); padding: 4px 2px; }
+nav a:hover { color: var(--ink); }
+</style>
+<nav>
+  <div class="wrap">
+    <b class="brush">谁是高手</b>
+    <ul>
+      <li><a href="#kandian">看点</a></li>
+      <li><a href="#gaoshou">角色</a></li>
+      <li><a href="#shangshou">上手</a></li>
+      <li><a href="#jietou">场景</a></li>
+      <li><a href="#shizhan">实战</a></li>
+      <li><a href="#xiazai">下载</a></li>
+      <li><a href="#jiaqun">交流群</a></li>
+    </ul>
+  </div>
+</nav>
+
+<style>
+.hero { position: relative; overflow: hidden; border-bottom: 6px solid var(--red); }
+.hero::before { content: ''; position: absolute; inset: 0; background: url(img/hero.jpg) center / cover; filter: brightness(.42) saturate(1.1); }
+.hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(18,15,38,.2), var(--night) 96%); }
+.hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: 1.1fr 1fr; gap: 24px; align-items: center; padding: 48px 0 56px; }
+.hero h1 img { width: min(520px, 100%); filter: drop-shadow(0 6px 0 rgba(0,0,0,.5)); }
+.hero .tag { margin-top: 14px; font-size: clamp(20px, 3vw, 28px); color: var(--paper); }
+.hero .tag em { font-style: normal; color: var(--yellow); }
+.hero .lede { margin-top: 10px; max-width: 34em; color: var(--ink); opacity: .9; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.btn { display: inline-block; padding: 12px 26px; border: 3px solid #000; border-radius: 6px; background: var(--yellow); color: #1a1200; font-weight: 800; font-size: 18px; text-decoration: none; box-shadow: 0 5px 0 #000; transition: transform .1s, box-shadow .1s; }
+.btn:hover { transform: translateY(2px); box-shadow: 0 3px 0 #000; }
+.btn.alt { background: var(--night2); color: var(--ink); border-color: var(--yellow); box-shadow: 0 5px 0 #000; }
+.facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 0; padding: 0; list-style: none; }
+.facts li { background: rgba(18,15,38,.78); border: 2px solid var(--red); border-radius: 8px; padding: 12px 14px; }
+.facts strong { display: block; font-size: 34px; line-height: 1.1; color: var(--yellow); font-variant-numeric: tabular-nums; }
+.facts span { font-size: 14px; color: var(--mute); }
+@media (max-width: 760px) { .hero .wrap { grid-template-columns: 1fr; padding: 28px 0 36px; } }
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1><img src="img/title.png" alt="谁是高手"></h1>
+      <p class="tag">90 年代南方小镇,<em>两个人</em>,一场街头乱斗</p>
+      <p class="lede">一只大鹅、一个书包、一把蒲扇、一封挂号信。茶亭街上谁都不服谁,拿起手机,约朋友当场分高下。</p>
+      <div class="cta">
+        <a class="btn" href="#xiazai">下载试玩版</a>
+        <a class="btn alt" href="#shizhan">看看实战</a>
+      </div>
+    </div>
+    <ul class="facts">
+      <li><strong>5</strong><span>位性格各异的角色</span></li>
+      <li><strong>6</strong><span>条真实感街巷场景</span></li>
+      <li><strong>2</strong><span>人局域网同屏对打</span></li>
+      <li><strong>3</strong><span>局 2 胜,每局 1 位援军</span></li>
+    </ul>
+  </div>
+</header>
+
+<style>
+section.blk { padding: 64px 0 8px; }
+.sec-h { display: flex; align-items: baseline; gap: 16px; margin-bottom: 26px; flex-wrap: wrap; }
+.sec-h h2 { font-size: clamp(40px, 7vw, 64px); line-height: 1.1; color: var(--yellow); text-shadow: 3px 3px 0 var(--red); }
+.sec-h p { color: var(--mute); max-width: 32em; }
+.feat { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.feat article { background: var(--night2); border: 2px solid #2d2656; border-left: 6px solid var(--red); border-radius: 6px; padding: 18px 18px 20px; }
+.feat h3 { font-size: 20px; color: var(--paper); margin-bottom: 6px; }
+.feat p { font-size: 15px; color: var(--mute); }
+.feat b { color: var(--yellow); }
+@media (max-width: 860px) { .feat { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .feat { grid-template-columns: 1fr; } }
+</style>
+<section class="blk" id="kandian">
+  <div class="wrap">
+    <div class="sec-h"><h2 class="brush">看点</h2><p>不是比谁手速快,是比谁更会搞事情。</p></div>
+    <div class="feat">
+      <article><h3>搓招放必杀</h3><p>摇杆搓 <b>↓ ↘ → 加拳或腿</b>,每位角色有 2 个专属新招式,攻击距离远、威力大,命中直接把人打飞。</p></article>
+      <article><h3>空中追击</h3><p>对手被打飞后,落地前还能补上最多 <b>3 下追击</b>,伤害逐次递减。连招能打多长,看你的手快不快。</p></article>
+      <article><h3>每局一个援军</h3><p>每局可以叫 1 位队友跑进场,<b>并肩作战 5 秒</b>。援军会自己出招放大招,也会被对手打倒。</p></article>
+      <article><h3>人人有大招</h3><p>气量攒满 70 点,放出专属大招:漫天试卷、巨人变身、群鹅乱舞。画面会跟着变,打出去很爽。</p></article>
+      <article><h3>公交车掉道具</h3><p>街上路过的公交车会往下掉东西:冰棒、汽水<b>回满气</b>,包子、葱油饼、羊肉串<b>回满血</b>。谁先捡到算谁的。</p></article>
+      <article><h3>面对面开打</h3><p>同一个 Wi-Fi 下一方创建房间,另一方输入加入,<b>不需要账号,不需要联网</b>。一个人也能和电脑练习。</p></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.roster { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+.card { position: relative; background: var(--night2); border: 2px solid #2d2656; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; transition: transform .15s, border-color .15s; }
+.card:hover { transform: translateY(-4px); border-color: var(--yellow); }
+.card .pic { background: linear-gradient(180deg, #2a2352, #171332); aspect-ratio: 2 / 3; }
+.card .pic img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.card .tx { padding: 12px 14px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.card h3 { font-size: 30px; line-height: 1.1; color: var(--yellow); }
+.card .role { font-size: 13px; color: #1a1200; background: var(--paper); align-self: flex-start; padding: 0 8px; border-radius: 3px; font-weight: 700; }
+.card p { font-size: 13.5px; line-height: 1.65; color: var(--mute); }
+.card .quote { color: var(--paper); font-style: normal; border-left: 3px solid var(--red); padding-left: 8px; }
+.card dl { margin: 4px 0 0; display: grid; grid-template-columns: auto 1fr; gap: 2px 8px; font-size: 13px; }
+.card dt { color: var(--red); font-weight: 700; }
+.card dd { margin: 0; color: var(--ink); }
+@media (max-width: 1000px) { .roster { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 640px) { .roster { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 400px) { .roster { grid-template-columns: 1fr; } }
+</style>
+<section class="blk" id="gaoshou">
+  <div class="wrap">
+    <div class="sec-h"><h2 class="brush">角色</h2><p>茶亭街出了名的五个狠人,每个人的打法都不一样。</p></div>
+    <div class="roster">
+      <article class="card"><div class="pic"><img loading="lazy" src="img/poster_ergou.webp" alt="二狗" width="420" height="630"></div><div class="tx">
+        <h3 class="brush">二狗</h3><span class="role">大鹅御主</span>
+        <p>孤儿,初三辍学,唯一的亲人是一只大鹅。茶亭街出了名的街溜子。</p>
+        <p class="quote">鹅!上!咬他!</p>
+        <dl><dt>新招</dt><dd>冲天炮 · 鹅毛飞踢</dd><dt>大招</dt><dd>群鹅乱舞</dd></dl></div></article>
+      <article class="card"><div class="pic"><img loading="lazy" src="img/poster_ajie.webp" alt="小杰" width="420" height="630"></div><div class="tx">
+        <h3 class="brush">小杰</h3><span class="role">眼镜仔</span>
+        <p>初二学生,成绩一般,打架第一。书包抡起来比板砖还硬。</p>
+        <p class="quote">作业没写完,先写你!</p>
+        <dl><dt>新招</dt><dd>书包抡砸 · 滑板突击</dd><dt>大招</dt><dd>漫天试卷</dd></dl></div></article>
+      <article class="card"><div class="pic"><img loading="lazy" src="img/poster_cuihua.webp" alt="翠花" width="420" height="630"></div><div class="tx">
+        <h3 class="brush">翠花</h3><span class="role">拖鞋女王</span>
+        <p>小杰的妈妈。菜市场砍价第一人,拖鞋出手百发百中,管孩子毫不手软。</p>
+        <p class="quote">小兔崽子,给我站住!</p>
+        <dl><dt>新招</dt><dd>回旋巴掌 · 菜篮横扫</dd><dt>大招</dt><dd>狮吼功</dd></dl></div></article>
+      <article class="card"><div class="pic"><img loading="lazy" src="img/poster_laowang.webp" alt="老王" width="420" height="630"></div><div class="tx">
+        <h3 class="brush">老王</h3><span class="role">搪瓷缸宗师</span>
+        <p>电游厅老板,躺在摇椅上看场子,搪瓷缸里泡着枸杞和绝世内功。</p>
+        <p class="quote">年轻人,要戒骄戒躁,喝口热茶。</p>
+        <dl><dt>新招</dt><dd>太极推掌 · 扇底撩</dd><dt>大招</dt><dd>扇舞漫天</dd></dl></div></article>
+      <article class="card"><div class="pic"><img loading="lazy" src="img/poster_postman.webp" alt="邮递员" width="420" height="630"></div><div class="tx">
+        <h3 class="brush">邮递员</h3><span class="role">风雨无阻</span>
+        <p>骑着二八大杠送了二十年信,膀大腰圆,谁挡路就撞谁。</p>
+        <p class="quote">您的信,请签收——用脸!</p>
+        <dl><dt>新招</dt><dd>邮包横抡 · 挂号信拍脸</dd><dt>大招</dt><dd>巨人变身</dd></dl></div></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.how { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
+.keys { width: 100%; border-collapse: collapse; background: var(--night2); border: 2px solid #2d2656; }
+.keys th, .keys td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #2d2656; vertical-align: top; }
+.keys th { width: 7.5em; color: var(--yellow); font-weight: 700; white-space: nowrap; }
+.keys td { color: var(--ink); font-size: 15px; }
+.keys kbd { font: 700 13px var(--sans); background: var(--red); color: #fff; border-radius: 4px; padding: 1px 7px; }
+.tips { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; counter-reset: t; }
+.tips li { counter-increment: t; position: relative; padding-left: 46px; color: var(--mute); }
+.tips li::before { content: counter(t); position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--red); color: #fff; font-weight: 800; display: grid; place-items: center; font-variant-numeric: tabular-nums; }
+.tips b { color: var(--paper); }
+@media (max-width: 800px) { .how { grid-template-columns: 1fr; } }
+</style>
+<section class="blk" id="shangshou">
+  <div class="wrap">
+    <div class="sec-h"><h2 class="brush">上手</h2><p>安卓手机横屏,左手摇杆,右手按键,三十秒就能懂。</p></div>
+    <div class="how">
+      <table class="keys">
+        <tbody>
+          <tr><th>移动</th><td>摇杆左右走,同方向快点两下冲刺,按住后方向防御。</td></tr>
+          <tr><th>拳 / 腿</th><td>站、蹲、跳起来都能出。蹲下加腿是扫腿,冲刺中按腿是滑铲。</td></tr>
+          <tr><th>新招式</th><td>摇杆搓 <kbd>↓</kbd> <kbd>↘</kbd> <kbd>→</kbd> 再按拳或腿,消耗 25 点气。</td></tr>
+          <tr><th>技能</th><td>每位角色一个专属技能,消耗 30 点左右的气。</td></tr>
+          <tr><th>大招</th><td>气量 70 点以上可放,可以被防御,但威力很大。</td></tr>
+          <tr><th>援军</th><td>每局 1 次。开关在选人界面,点头像选择援军。</td></tr>
+        </tbody>
+      </table>
+      <ol class="tips">
+        <li><b>连打三拳</b>,第三下是收尾重拳,会把对手打飞,是最容易上手的起手。</li>
+        <li>对手被<b>打飞到空中</b>时,马上再补一下就是追击,最多 3 下。</li>
+        <li>援军在你身后?<b>按住后方向再出招</b>,角色会转身打它。</li>
+        <li>同一方向<b>快速点两下</b>是冲刺,往后点两下是后撤步,能躲开一些招式。</li>
+        <li>街上会有公交车路过,车上会掉下道具,<b>看到掉下来的东西别客气</b>。</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<style>
+.streets { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.streets figure { margin: 0; position: relative; border: 3px solid #000; border-radius: 6px; overflow: hidden; background: #000; }
+.streets img { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; transition: transform .4s; }
+.streets figure:hover img { transform: scale(1.05); }
+.streets figcaption { position: absolute; left: 0; bottom: 0; padding: 4px 14px 4px 12px; font-size: 20px; font-weight: 800; letter-spacing: .08em; line-height: 1.3; background: var(--red); color: #fff; border-top-right-radius: 8px; }
+@media (max-width: 800px) { .streets { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 460px) { .streets { grid-template-columns: 1fr; } }
+</style>
+<section class="blk" id="jietou">
+  <div class="wrap">
+    <div class="sec-h"><h2 class="brush">街头巷</h2><p>从中学门口到桥头,同一条街,白天和夜晚是两种味道。</p></div>
+    <div class="streets">
+      <figure><img loading="lazy" src="img/stage_longzhou.jpg" alt="龙洲中学" width="720" height="360"><figcaption>龙洲中学</figcaption></figure>
+      <figure><img loading="lazy" src="img/stage_taohualun.jpg" alt="桃花仑" width="720" height="360"><figcaption>桃花仑</figcaption></figure>
+      <figure><img loading="lazy" src="img/stage_wuyilu.jpg" alt="五一路" width="720" height="360"><figcaption>五一路</figcaption></figure>
+      <figure><img loading="lazy" src="img/stage_mashijie.jpg" alt="麻石街" width="720" height="360"><figcaption>麻石街</figcaption></figure>
+      <figure><img loading="lazy" src="img/stage_peigongting.jpg" alt="裴公亭" width="720" height="360"><figcaption>裴公亭</figcaption></figure>
+      <figure><img loading="lazy" src="img/stage_qiaotou.jpg" alt="桥头" width="720" height="360"><figcaption>桥头</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.shots figure { margin: 0; border: 3px solid #000; border-radius: 6px; overflow: hidden; background: #000; position: relative; }
+.shots figure:first-child { grid-column: span 2; }
+.shots img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.shots figcaption { position: absolute; left: 10px; bottom: 10px; background: rgba(18,15,38,.85); border: 1px solid var(--yellow); color: var(--paper); font-size: 13px; padding: 2px 10px; border-radius: 4px; }
+@media (max-width: 700px) { .shots { grid-template-columns: 1fr; } .shots figure:first-child { grid-column: auto; } }
+</style>
+<section class="blk" id="shizhan">
+  <div class="wrap">
+    <div class="sec-h"><h2 class="brush">实战</h2><p>以下均为游戏内实机画面。</p></div>
+    <div class="shots">
+      <figure><img loading="lazy" src="img/shot_fight1.jpg" alt="二狗用冲天炮把对手打上半空,背景是飘雪的老街" width="1280" height="720"><figcaption>二狗的冲天炮,一拳把人送上半空</figcaption></figure>
+      <figure><img loading="lazy" src="img/shot_ult.jpg" alt="邮递员放出巨人变身大招,身边燃起火焰" width="1280" height="720"><figcaption>邮递员大招:巨人变身</figcaption></figure>
+      <figure><img loading="lazy" src="img/shot_select.jpg" alt="选人界面,可以选择角色、场景和援军" width="1280" height="720"><figcaption>选人界面:角色、场景、援军</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.dl { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.dl article { background: var(--night2); border: 3px solid var(--yellow); border-radius: 8px; padding: 22px 22px 26px; display: flex; flex-direction: column; gap: 10px; }
+.dl article.full { border-color: #2d2656; }
+.dl h3 { font-size: 22px; color: var(--paper); }
+.dl ul { margin: 0; padding-left: 1.2em; color: var(--mute); font-size: 15px; }
+.dl .btn { align-self: flex-start; margin-top: 6px; }
+.dl small { color: var(--mute); }
+.note { margin-top: 18px; color: var(--mute); font-size: 14px; }
+@media (max-width: 700px) { .dl { grid-template-columns: 1fr; } }
+footer { margin-top: 72px; border-top: 6px solid var(--red); background: #0c0a1b; padding: 26px 0 34px; color: var(--mute); font-size: 14px; }
+footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; }
+</style>
+<section class="blk" id="xiazai">
+  <div class="wrap">
+    <div class="sec-h"><h2 class="brush">来一局</h2><p>目前支持安卓手机和平板,横屏游玩。</p></div>
+    <div class="dl">
+      <article>
+        <h3>试玩版</h3>
+        <ul>
+          <li>开放二狗、小杰两位角色,龙洲中学、桃花仑两个场景</li>
+          <li>搓招、大招、援军、道具、局域网联机全部可用</li>
+          <li>电脑难度开放“傻瓜”和“普通”</li>
+        </ul>
+        <!-- 发布前把下面 href 换成试玩版 APK 的真实下载地址 -->
+        <a class="btn" href="#xiazai" id="dl-demo">下载试玩版 APK</a>
+        <small>应用名:谁是高手 试玩版</small>
+      </article>
+      <article class="full">
+        <h3>完整版 · 筹备中</h3>
+        <ul>
+          <li>5 位角色、6 个场景全部开放</li>
+          <li>电脑难度加上“高手”档</li>
+          <li>试玩版和完整版可以装在同一台手机上</li>
+        </ul>
+        <!-- 完整版上线后,把下面按钮改成购买页面地址 -->
+        <a class="btn alt" href="#jiaqun" id="dl-full">加群获取上线通知</a>
+        <small>完整版筹备中,上线消息会第一时间发在交流群</small>
+      </article>
+    </div>
+    <p class="note">安装提示:首次安装安卓会提示“允许安装未知来源应用”,在设置里允许浏览器安装即可。联机对战需要两台手机连到同一个 Wi-Fi。试玩版和完整版因角色不同,彼此不能联机。</p>
+  </div>
+</section>
+
+<style>
+.qq { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.qq a.g { display: flex; flex-direction: column; gap: 4px; background: var(--night2); border: 2px solid #2d2656; border-left: 6px solid var(--yellow); border-radius: 6px; padding: 16px 18px; text-decoration: none; transition: border-color .15s, transform .15s; }
+.qq a.g:hover { border-color: var(--yellow); transform: translateY(-3px); }
+.qq strong { font-size: 20px; color: var(--paper); }
+.qq span { color: var(--mute); font-size: 14px; }
+.qq em { font-style: normal; color: var(--yellow); font-weight: 700; margin-top: 4px; }
+.mail { margin-top: 16px; color: var(--mute); }
+.mail b { color: var(--ink); font-variant-numeric: tabular-nums; }
+@media (max-width: 640px) { .qq { grid-template-columns: 1fr; } }
+</style>
+<section class="blk" id="jiaqun">
+  <div class="wrap">
+    <div class="sec-h"><h2 class="brush">找人</h2><p>加入交流群,找人联机、反馈问题、提建议。</p></div>
+    <div class="qq">
+      <a class="g" href="https://qm.qq.com/q/RX5XxMSR6a" target="_blank" rel="noopener"><strong>谁是高手 1 群</strong><span>QQ 群,点击链接加入群聊</span><em>加入 1 群</em></a>
+      <a class="g" href="https://qm.qq.com/q/WwsDp4A2SA" target="_blank" rel="noopener"><strong>谁是高手 2 群</strong><span>QQ 群,点击链接加入群聊</span><em>加入 2 群</em></a>
+    </div>
+    <p class="mail">合作与反馈邮箱:<b>15297739@qq.com</b></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>谁是高手 · 双人搞笑街头乱斗 · 联系邮箱 15297739@qq.com</span>
+    <span>故事发生在虚构的茶亭街,人物与情节纯属虚构。</span>
+  </div>
+</footer>
+</body>
+</html>
